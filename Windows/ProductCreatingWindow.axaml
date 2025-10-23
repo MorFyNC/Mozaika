@@ -1,0 +1,30 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Mozaika.ProductCreatingWindow"
+        Title="ProductCreatingWindow">
+    <Grid>
+        <Grid.RowDefinitions>
+			<RowDefinition/>
+			<RowDefinition Height="10*"/>
+			<RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Vertical">
+            <TextBlock HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,25,0,0" TextAlignment="Center">Добавление/изменение продукции</TextBlock>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Top">
+                <Button x:Name="MainTab" Classes="Tab" Click="MainTab_Click" IsEnabled="False">Основные данные</Button>
+                <Button x:Name="MaterialsTab" Classes="Tab" Click="MaterialsTab_Click">Материалы</Button>
+            </StackPanel>
+        </StackPanel>
+
+        <ContentControl Grid.Row="1" x:Name="MainContentControl"></ContentControl>
+
+        <StackPanel Grid.Row="2" HorizontalAlignment="Center" Orientation="Horizontal">
+			<Button x:Name="OkBtn" Click="OkBtn_Click" Classes="Tab">Ок</Button>
+			<Button x:Name="Cancel" Click="Cancel_Click" Classes="Tab">Отмена</Button>
+        </StackPanel>
+    </Grid>
+</Window>

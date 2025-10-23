@@ -1,0 +1,28 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Mozaika.ProductCreatingMaterialsPage">
+  <Grid>
+	  <Grid.RowDefinitions>
+			<RowDefinition Height="10*"/>
+			<RowDefinition Height="1*"/>
+        </Grid.RowDefinitions>
+
+		<DataGrid
+            Grid.Row="0"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Center"
+            x:Name="MaterialsDg" 
+            AutoGenerateColumns="True"
+            CanUserSortColumns="True"
+            CanUserResizeColumns="True"
+            Height="400"
+            Background="#ABCFCE"/>
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Bottom">
+			<Button x:Name="AddBtn" Classes="Tab" Click="AddBtn_Click">+</Button>
+            <Button x:Name="RemoveBtn" Classes="Tab" Click="RemoveBtn_Click">-</Button>
+        </StackPanel>
+  </Grid>
+</UserControl>

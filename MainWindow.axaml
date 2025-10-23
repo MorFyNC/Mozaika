@@ -1,0 +1,21 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Mozaika.MainWindow"
+        Title="Мозаика" Icon="C:\Users\MorFy\source\repos\Mozaika\Мозаика.ico" Background="White">
+    <Grid>
+		<Grid.RowDefinitions>
+			<RowDefinition/>
+			<RowDefinition Height="3*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0, 20, 0, 0" Grid.Row="0" Orientation="Horizontal">
+            <Button Click="ProductsTab_Click" Classes="Tab" x:Name="ProductsTab" IsEnabled="False">Продукты</Button>
+            <Button Click="MaterialsTab_Click" Classes="Tab" x:Name="MaterialsTab">Материалы</Button>
+        </StackPanel>
+
+        <UserControl x:Name="MainUserControl" Grid.Column="1" Grid.Row="1"></UserControl>
+    </Grid>
+</Window>

@@ -1,0 +1,24 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="300" d:DesignHeight="220"
+             x:Class="Mozaika.ProductMaterialAddWindow">
+  <Grid>
+	  <StackPanel Orientation="Vertical" HorizontalAlignment="Center" Spacing="10">
+		  <TextBlock HorizontalAlignment="Center">Добавить материал</TextBlock>
+          <StackPanel Orientation="Vertical">
+              <TextBlock Classes="authLabel">Материал</TextBlock>
+              <ComboBox x:Name="MaterialCb" Width="200"></ComboBox>
+          </StackPanel>
+          <StackPanel Orientation="Vertical">
+              <TextBlock Classes="authLabel">Количество</TextBlock>
+              <NumericUpDown x:Name="QuantityNum" Width="200"></NumericUpDown>
+          </StackPanel>
+          <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Spacing="15">
+              <Button x:Name="OkBtn" Click="OkBtn_Click" Width="60" HorizontalContentAlignment="Center">Ок</Button>
+              <Button x:Name="Cancel" Click="Cancel_Click">Отмена</Button>
+          </StackPanel>
+      </StackPanel>
+  </Grid>
+</UserControl>
